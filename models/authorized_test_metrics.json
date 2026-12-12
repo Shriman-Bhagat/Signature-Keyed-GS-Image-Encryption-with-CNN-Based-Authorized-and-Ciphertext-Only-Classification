@@ -1,0 +1,10 @@
+{
+  "test_samples": 366,
+  "accuracy": 0.2568306010928962,
+  "balanced_accuracy": 0.24951346692523163,
+  "macro_precision": 0.2225338133918305,
+  "macro_recall": 0.24951346692523163,
+  "macro_f1": 0.18250306177173858,
+  "mean_max_confidence": 0.2395785003900528,
+  "mean_true_class_probability": 0.14837411046028137
+}

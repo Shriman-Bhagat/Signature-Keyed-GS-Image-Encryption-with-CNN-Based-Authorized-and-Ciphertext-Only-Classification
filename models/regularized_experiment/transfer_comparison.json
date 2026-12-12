@@ -1,0 +1,20 @@
+{
+  "authorized": {
+    "test_samples": 366,
+    "accuracy": 0.7868852459016393,
+    "balanced_accuracy": 0.7778571755042343,
+    "macro_precision": 0.8200698377645746,
+    "macro_recall": 0.7778571755042343,
+    "macro_f1": 0.7791021162111966
+  },
+  "attacker": {
+    "test_samples": 366,
+    "accuracy": 0.04918032786885246,
+    "balanced_accuracy": 0.04,
+    "macro_precision": 0.0019672131147540984,
+    "macro_recall": 0.04,
+    "macro_f1": 0.00375
+  },
+  "accuracy_gap": 0.7377049180327868,
+  "note": "Same original held-out test samples; attacker receives ciphertext phase only."
+}

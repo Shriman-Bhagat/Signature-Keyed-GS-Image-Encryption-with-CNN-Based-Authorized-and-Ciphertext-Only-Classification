@@ -1,0 +1,367 @@
+sample_id,true_label,predicted_label,true_identity,predicted_identity,max_confidence,correct
+Alexandra Daddario__Alexandra Daddario_83,0,3,Alexandra Daddario,Andy Samberg,0.09926877,False
+Alexandra Daddario__Alexandra Daddario_9,0,7,Alexandra Daddario,Camila Cabello,0.2708728,False
+Alexandra Daddario__Alexandra Daddario_12,0,7,Alexandra Daddario,Camila Cabello,0.1587955,False
+Alexandra Daddario__Alexandra Daddario_58,0,7,Alexandra Daddario,Camila Cabello,0.20485824,False
+Alexandra Daddario__Alexandra Daddario_77,0,7,Alexandra Daddario,Camila Cabello,0.24134558,False
+Alexandra Daddario__Alexandra Daddario_19,0,2,Alexandra Daddario,Amitabh Bachchan,0.09901766,False
+Alexandra Daddario__Alexandra Daddario_71,0,20,Alexandra Daddario,Priyanka Chopra,0.087326944,False
+Alexandra Daddario__Alexandra Daddario_20,0,5,Alexandra Daddario,Billie Eilish,0.120333456,False
+Alexandra Daddario__Alexandra Daddario_24,0,7,Alexandra Daddario,Camila Cabello,0.29103538,False
+Alexandra Daddario__Alexandra Daddario_34,0,20,Alexandra Daddario,Priyanka Chopra,0.2149981,False
+Alexandra Daddario__Alexandra Daddario_37,0,20,Alexandra Daddario,Priyanka Chopra,0.21620347,False
+Alexandra Daddario__Alexandra Daddario_40,0,21,Alexandra Daddario,Robert Downey Jr,0.23754564,False
+Alexandra Daddario__Alexandra Daddario_11,0,20,Alexandra Daddario,Priyanka Chopra,0.12029077,False
+Alexandra Daddario__Alexandra Daddario_21,0,7,Alexandra Daddario,Camila Cabello,0.16007796,False
+Alexandra Daddario__Alexandra Daddario_82,0,19,Alexandra Daddario,Natalie Portman,0.15465088,False
+Alia Bhatt__Alia Bhatt_24,1,16,Alia Bhatt,Jessica Alba,0.14424853,False
+Alia Bhatt__Alia Bhatt_39,1,20,Alia Bhatt,Priyanka Chopra,0.17711212,False
+Alia Bhatt__Alia Bhatt_25,1,20,Alia Bhatt,Priyanka Chopra,0.11474362,False
+Alia Bhatt__Alia Bhatt_61,1,7,Alia Bhatt,Camila Cabello,0.3768583,False
+Alia Bhatt__Alia Bhatt_54,1,16,Alia Bhatt,Jessica Alba,0.09927442,False
+Alia Bhatt__Alia Bhatt_66,1,20,Alia Bhatt,Priyanka Chopra,0.1574599,False
+Alia Bhatt__Alia Bhatt_77,1,0,Alia Bhatt,Alexandra Daddario,0.16330121,False
+Alia Bhatt__Alia Bhatt_45,1,20,Alia Bhatt,Priyanka Chopra,0.20825028,False
+Alia Bhatt__Alia Bhatt_74,1,23,Alia Bhatt,Vijay Deverakonda,0.17292556,False
+Alia Bhatt__Alia Bhatt_33,1,19,Alia Bhatt,Natalie Portman,0.10717367,False
+Alia Bhatt__Alia Bhatt_16,1,20,Alia Bhatt,Priyanka Chopra,0.22902128,False
+Alia Bhatt__Alia Bhatt_4,1,0,Alia Bhatt,Alexandra Daddario,0.17508698,False
+Alia Bhatt__Alia Bhatt_55,1,16,Alia Bhatt,Jessica Alba,0.116027385,False
+Amitabh Bachchan__Amitabh Bachchan_66,2,2,Amitabh Bachchan,Amitabh Bachchan,0.6522369,True
+Amitabh Bachchan__Amitabh Bachchan_39,2,2,Amitabh Bachchan,Amitabh Bachchan,0.85919267,True
+Amitabh Bachchan__Amitabh Bachchan_28,2,2,Amitabh Bachchan,Amitabh Bachchan,0.89605796,True
+Amitabh Bachchan__Amitabh Bachchan_63,2,2,Amitabh Bachchan,Amitabh Bachchan,0.86264884,True
+Amitabh Bachchan__Amitabh Bachchan_7,2,2,Amitabh Bachchan,Amitabh Bachchan,0.6677093,True
+Amitabh Bachchan__Amitabh Bachchan_23,2,2,Amitabh Bachchan,Amitabh Bachchan,0.46959987,True
+Amitabh Bachchan__Amitabh Bachchan_16,2,2,Amitabh Bachchan,Amitabh Bachchan,0.6693571,True
+Amitabh Bachchan__Amitabh Bachchan_65,2,2,Amitabh Bachchan,Amitabh Bachchan,0.54191405,True
+Amitabh Bachchan__Amitabh Bachchan_73,2,2,Amitabh Bachchan,Amitabh Bachchan,0.77191985,True
+Amitabh Bachchan__Amitabh Bachchan_18,2,2,Amitabh Bachchan,Amitabh Bachchan,0.5201768,True
+Amitabh Bachchan__Amitabh Bachchan_8,2,2,Amitabh Bachchan,Amitabh Bachchan,0.6535081,True
+Amitabh Bachchan__Amitabh Bachchan_36,2,2,Amitabh Bachchan,Amitabh Bachchan,0.3210603,True
+Andy Samberg__Andy Samberg_58,3,21,Andy Samberg,Robert Downey Jr,0.28389397,False
+Andy Samberg__Andy Samberg_24,3,3,Andy Samberg,Andy Samberg,0.16706902,True
+Andy Samberg__Andy Samberg_60,3,21,Andy Samberg,Robert Downey Jr,0.20677033,False
+Andy Samberg__Andy Samberg_70,3,21,Andy Samberg,Robert Downey Jr,0.32958698,False
+Andy Samberg__Andy Samberg_9,3,21,Andy Samberg,Robert Downey Jr,0.28205436,False
+Andy Samberg__Andy Samberg_30,3,21,Andy Samberg,Robert Downey Jr,0.1817805,False
+Andy Samberg__Andy Samberg_37,3,21,Andy Samberg,Robert Downey Jr,0.16253842,False
+Andy Samberg__Andy Samberg_20,3,23,Andy Samberg,Vijay Deverakonda,0.23031165,False
+Andy Samberg__Andy Samberg_48,3,21,Andy Samberg,Robert Downey Jr,0.23961243,False
+Andy Samberg__Andy Samberg_55,3,6,Andy Samberg,Brad Pitt,0.18475093,False
+Andy Samberg__Andy Samberg_15,3,6,Andy Samberg,Brad Pitt,0.23141392,False
+Andy Samberg__Andy Samberg_2,3,3,Andy Samberg,Andy Samberg,0.15967996,True
+Andy Samberg__Andy Samberg_83,3,21,Andy Samberg,Robert Downey Jr,0.3774224,False
+Andy Samberg__Andy Samberg_84,3,21,Andy Samberg,Robert Downey Jr,0.3289892,False
+Andy Samberg__Andy Samberg_87,3,21,Andy Samberg,Robert Downey Jr,0.21802929,False
+Anushka Sharma__Anushka Sharma_12,4,20,Anushka Sharma,Priyanka Chopra,0.18654086,False
+Anushka Sharma__Anushka Sharma_14,4,3,Anushka Sharma,Andy Samberg,0.14036027,False
+Anushka Sharma__Anushka Sharma_41,4,2,Anushka Sharma,Amitabh Bachchan,0.21566953,False
+Anushka Sharma__Anushka Sharma_44,4,0,Anushka Sharma,Alexandra Daddario,0.24032253,False
+Anushka Sharma__Anushka Sharma_35,4,23,Anushka Sharma,Vijay Deverakonda,0.15268356,False
+Anushka Sharma__Anushka Sharma_0,4,2,Anushka Sharma,Amitabh Bachchan,0.19220541,False
+Anushka Sharma__Anushka Sharma_17,4,3,Anushka Sharma,Andy Samberg,0.15240698,False
+Anushka Sharma__Anushka Sharma_45,4,0,Anushka Sharma,Alexandra Daddario,0.177004,False
+Anushka Sharma__Anushka Sharma_61,4,0,Anushka Sharma,Alexandra Daddario,0.16178782,False
+Anushka Sharma__Anushka Sharma_43,4,2,Anushka Sharma,Amitabh Bachchan,0.28491783,False
+Anushka Sharma__Anushka Sharma_23,4,3,Anushka Sharma,Andy Samberg,0.17887753,False
+Billie Eilish__Billie Eilish_86,5,3,Billie Eilish,Andy Samberg,0.16093346,False
+Billie Eilish__Billie Eilish_50,5,7,Billie Eilish,Camila Cabello,0.2590359,False
+Billie Eilish__Billie Eilish_44,5,5,Billie Eilish,Billie Eilish,0.12985384,True
+Billie Eilish__Billie Eilish_13,5,3,Billie Eilish,Andy Samberg,0.10491877,False
+Billie Eilish__Billie Eilish_23,5,12,Billie Eilish,Ellen Degeneres,0.17959054,False
+Billie Eilish__Billie Eilish_59,5,21,Billie Eilish,Robert Downey Jr,0.14686015,False
+Billie Eilish__Billie Eilish_25,5,21,Billie Eilish,Robert Downey Jr,0.14497444,False
+Billie Eilish__Billie Eilish_72,5,5,Billie Eilish,Billie Eilish,0.1598516,True
+Billie Eilish__Billie Eilish_76,5,12,Billie Eilish,Ellen Degeneres,0.18749894,False
+Billie Eilish__Billie Eilish_51,5,6,Billie Eilish,Brad Pitt,0.124723166,False
+Billie Eilish__Billie Eilish_12,5,12,Billie Eilish,Ellen Degeneres,0.27413505,False
+Billie Eilish__Billie Eilish_71,5,5,Billie Eilish,Billie Eilish,0.096095145,True
+Billie Eilish__Billie Eilish_26,5,5,Billie Eilish,Billie Eilish,0.13917401,True
+Billie Eilish__Billie Eilish_89,5,12,Billie Eilish,Ellen Degeneres,0.40188506,False
+Billie Eilish__Billie Eilish_17,5,5,Billie Eilish,Billie Eilish,0.13708371,True
+Billie Eilish__Billie Eilish_21,5,7,Billie Eilish,Camila Cabello,0.20581152,False
+Brad Pitt__Brad Pitt_69,6,6,Brad Pitt,Brad Pitt,0.26381853,True
+Brad Pitt__Brad Pitt_34,6,6,Brad Pitt,Brad Pitt,0.25385445,True
+Brad Pitt__Brad Pitt_94,6,21,Brad Pitt,Robert Downey Jr,0.25262386,False
+Brad Pitt__Brad Pitt_39,6,3,Brad Pitt,Andy Samberg,0.15980017,False
+Brad Pitt__Brad Pitt_12,6,6,Brad Pitt,Brad Pitt,0.15433922,True
+Brad Pitt__Brad Pitt_112,6,15,Brad Pitt,Hugh Jackman,0.22860427,False
+Brad Pitt__Brad Pitt_54,6,6,Brad Pitt,Brad Pitt,0.22916333,True
+Brad Pitt__Brad Pitt_24,6,6,Brad Pitt,Brad Pitt,0.19289537,True
+Brad Pitt__Brad Pitt_71,6,6,Brad Pitt,Brad Pitt,0.2283274,True
+Brad Pitt__Brad Pitt_37,6,6,Brad Pitt,Brad Pitt,0.19498774,True
+Brad Pitt__Brad Pitt_28,6,21,Brad Pitt,Robert Downey Jr,0.18544723,False
+Brad Pitt__Brad Pitt_38,6,6,Brad Pitt,Brad Pitt,0.23588048,True
+Brad Pitt__Brad Pitt_68,6,21,Brad Pitt,Robert Downey Jr,0.24524981,False
+Brad Pitt__Brad Pitt_26,6,6,Brad Pitt,Brad Pitt,0.2705899,True
+Brad Pitt__Brad Pitt_49,6,6,Brad Pitt,Brad Pitt,0.20644218,True
+Brad Pitt__Brad Pitt_25,6,21,Brad Pitt,Robert Downey Jr,0.27425596,False
+Brad Pitt__Brad Pitt_95,6,21,Brad Pitt,Robert Downey Jr,0.30942225,False
+Brad Pitt__Brad Pitt_74,6,2,Brad Pitt,Amitabh Bachchan,0.60588557,False
+Camila Cabello__Camila Cabello_10,7,7,Camila Cabello,Camila Cabello,0.40852585,True
+Camila Cabello__Camila Cabello_53,7,7,Camila Cabello,Camila Cabello,0.32573736,True
+Camila Cabello__Camila Cabello_8,7,7,Camila Cabello,Camila Cabello,0.34757912,True
+Camila Cabello__Camila Cabello_32,7,7,Camila Cabello,Camila Cabello,0.36411843,True
+Camila Cabello__Camila Cabello_15,7,7,Camila Cabello,Camila Cabello,0.2837412,True
+Camila Cabello__Camila Cabello_84,7,7,Camila Cabello,Camila Cabello,0.26679218,True
+Camila Cabello__Camila Cabello_62,7,7,Camila Cabello,Camila Cabello,0.24760273,True
+Camila Cabello__Camila Cabello_71,7,2,Camila Cabello,Amitabh Bachchan,0.14486079,False
+Camila Cabello__Camila Cabello_47,7,7,Camila Cabello,Camila Cabello,0.35875922,True
+Camila Cabello__Camila Cabello_56,7,0,Camila Cabello,Alexandra Daddario,0.18643372,False
+Camila Cabello__Camila Cabello_57,7,7,Camila Cabello,Camila Cabello,0.25590584,True
+Camila Cabello__Camila Cabello_16,7,7,Camila Cabello,Camila Cabello,0.2659145,True
+Camila Cabello__Camila Cabello_33,7,7,Camila Cabello,Camila Cabello,0.30143756,True
+Camila Cabello__Camila Cabello_26,7,7,Camila Cabello,Camila Cabello,0.46899956,True
+Charlize Theron__Charlize Theron_11,8,18,Charlize Theron,Margot Robbie,0.20060827,False
+Charlize Theron__Charlize Theron_20,8,9,Charlize Theron,Claire Holt,0.15870102,False
+Charlize Theron__Charlize Theron_44,8,12,Charlize Theron,Ellen Degeneres,0.21020725,False
+Charlize Theron__Charlize Theron_27,8,12,Charlize Theron,Ellen Degeneres,0.3212773,False
+Charlize Theron__Charlize Theron_8,8,12,Charlize Theron,Ellen Degeneres,0.28040567,False
+Charlize Theron__Charlize Theron_28,8,12,Charlize Theron,Ellen Degeneres,0.3111172,False
+Charlize Theron__Charlize Theron_51,8,18,Charlize Theron,Margot Robbie,0.18356209,False
+Charlize Theron__Charlize Theron_38,8,18,Charlize Theron,Margot Robbie,0.20667017,False
+Charlize Theron__Charlize Theron_62,8,9,Charlize Theron,Claire Holt,0.15482453,False
+Charlize Theron__Charlize Theron_33,8,12,Charlize Theron,Ellen Degeneres,0.34633347,False
+Charlize Theron__Charlize Theron_74,8,8,Charlize Theron,Charlize Theron,0.21210065,True
+Charlize Theron__Charlize Theron_21,8,8,Charlize Theron,Charlize Theron,0.19662079,True
+Charlize Theron__Charlize Theron_63,8,5,Charlize Theron,Billie Eilish,0.10534224,False
+Claire Holt__Claire Holt_30,9,12,Claire Holt,Ellen Degeneres,0.27409238,False
+Claire Holt__Claire Holt_69,9,12,Claire Holt,Ellen Degeneres,0.26990235,False
+Claire Holt__Claire Holt_1,9,0,Claire Holt,Alexandra Daddario,0.15867464,False
+Claire Holt__Claire Holt_73,9,12,Claire Holt,Ellen Degeneres,0.17711636,False
+Claire Holt__Claire Holt_88,9,12,Claire Holt,Ellen Degeneres,0.26078257,False
+Claire Holt__Claire Holt_78,9,12,Claire Holt,Ellen Degeneres,0.13726574,False
+Claire Holt__Claire Holt_40,9,16,Claire Holt,Jessica Alba,0.14937523,False
+Claire Holt__Claire Holt_48,9,8,Claire Holt,Charlize Theron,0.1912268,False
+Claire Holt__Claire Holt_39,9,5,Claire Holt,Billie Eilish,0.17349234,False
+Claire Holt__Claire Holt_5,9,12,Claire Holt,Ellen Degeneres,0.1982773,False
+Claire Holt__Claire Holt_33,9,16,Claire Holt,Jessica Alba,0.10851658,False
+Claire Holt__Claire Holt_65,9,16,Claire Holt,Jessica Alba,0.20048715,False
+Claire Holt__Claire Holt_3,9,18,Claire Holt,Margot Robbie,0.14480956,False
+Claire Holt__Claire Holt_46,9,8,Claire Holt,Charlize Theron,0.21955663,False
+Claire Holt__Claire Holt_66,9,5,Claire Holt,Billie Eilish,0.25692183,False
+Courtney Cox__Courtney Cox_34,10,16,Courtney Cox,Jessica Alba,0.17782043,False
+Courtney Cox__Courtney Cox_57,10,3,Courtney Cox,Andy Samberg,0.16727449,False
+Courtney Cox__Courtney Cox_22,10,7,Courtney Cox,Camila Cabello,0.2787067,False
+Courtney Cox__Courtney Cox_37,10,5,Courtney Cox,Billie Eilish,0.17075427,False
+Courtney Cox__Courtney Cox_18,10,16,Courtney Cox,Jessica Alba,0.1517215,False
+Courtney Cox__Courtney Cox_43,10,16,Courtney Cox,Jessica Alba,0.15747418,False
+Courtney Cox__Courtney Cox_74,10,7,Courtney Cox,Camila Cabello,0.34588227,False
+Courtney Cox__Courtney Cox_78,10,5,Courtney Cox,Billie Eilish,0.13935143,False
+Courtney Cox__Courtney Cox_26,10,7,Courtney Cox,Camila Cabello,0.34351984,False
+Courtney Cox__Courtney Cox_14,10,13,Courtney Cox,Henry Cavill,0.08930918,False
+Courtney Cox__Courtney Cox_75,10,0,Courtney Cox,Alexandra Daddario,0.13655253,False
+Courtney Cox__Courtney Cox_17,10,2,Courtney Cox,Amitabh Bachchan,0.6730181,False
+Elizabeth Olsen__Elizabeth Olsen_68,11,9,Elizabeth Olsen,Claire Holt,0.17988329,False
+Elizabeth Olsen__Elizabeth Olsen_1,11,9,Elizabeth Olsen,Claire Holt,0.20435742,False
+Elizabeth Olsen__Elizabeth Olsen_23,11,5,Elizabeth Olsen,Billie Eilish,0.11754787,False
+Elizabeth Olsen__Elizabeth Olsen_43,11,16,Elizabeth Olsen,Jessica Alba,0.12817982,False
+Elizabeth Olsen__Elizabeth Olsen_46,11,8,Elizabeth Olsen,Charlize Theron,0.1770001,False
+Elizabeth Olsen__Elizabeth Olsen_59,11,5,Elizabeth Olsen,Billie Eilish,0.10335148,False
+Elizabeth Olsen__Elizabeth Olsen_13,11,16,Elizabeth Olsen,Jessica Alba,0.12714499,False
+Elizabeth Olsen__Elizabeth Olsen_18,11,18,Elizabeth Olsen,Margot Robbie,0.20505564,False
+Elizabeth Olsen__Elizabeth Olsen_6,11,8,Elizabeth Olsen,Charlize Theron,0.21130627,False
+Elizabeth Olsen__Elizabeth Olsen_66,11,9,Elizabeth Olsen,Claire Holt,0.15637456,False
+Elizabeth Olsen__Elizabeth Olsen_67,11,16,Elizabeth Olsen,Jessica Alba,0.13148133,False
+Elizabeth Olsen__Elizabeth Olsen_4,11,18,Elizabeth Olsen,Margot Robbie,0.17866759,False
+Ellen Degeneres__Ellen Degeneres_36,12,12,Ellen Degeneres,Ellen Degeneres,0.41324747,True
+Ellen Degeneres__Ellen Degeneres_11,12,6,Ellen Degeneres,Brad Pitt,0.23103215,False
+Ellen Degeneres__Ellen Degeneres_22,12,12,Ellen Degeneres,Ellen Degeneres,0.2779876,True
+Ellen Degeneres__Ellen Degeneres_65,12,5,Ellen Degeneres,Billie Eilish,0.14642243,False
+Ellen Degeneres__Ellen Degeneres_9,12,12,Ellen Degeneres,Ellen Degeneres,0.3466566,True
+Ellen Degeneres__Ellen Degeneres_41,12,12,Ellen Degeneres,Ellen Degeneres,0.40099034,True
+Ellen Degeneres__Ellen Degeneres_23,12,12,Ellen Degeneres,Ellen Degeneres,0.38138747,True
+Ellen Degeneres__Ellen Degeneres_72,12,12,Ellen Degeneres,Ellen Degeneres,0.3883619,True
+Ellen Degeneres__Ellen Degeneres_4,12,12,Ellen Degeneres,Ellen Degeneres,0.39511397,True
+Ellen Degeneres__Ellen Degeneres_32,12,12,Ellen Degeneres,Ellen Degeneres,0.32799655,True
+Ellen Degeneres__Ellen Degeneres_14,12,12,Ellen Degeneres,Ellen Degeneres,0.41260317,True
+Ellen Degeneres__Ellen Degeneres_6,12,12,Ellen Degeneres,Ellen Degeneres,0.35496125,True
+Henry Cavill__Henry Cavill_14,13,6,Henry Cavill,Brad Pitt,0.20224832,False
+Henry Cavill__Henry Cavill_41,13,21,Henry Cavill,Robert Downey Jr,0.19383192,False
+Henry Cavill__Henry Cavill_71,13,6,Henry Cavill,Brad Pitt,0.17042086,False
+Henry Cavill__Henry Cavill_61,13,15,Henry Cavill,Hugh Jackman,0.17908747,False
+Henry Cavill__Henry Cavill_18,13,2,Henry Cavill,Amitabh Bachchan,0.2845361,False
+Henry Cavill__Henry Cavill_101,13,21,Henry Cavill,Robert Downey Jr,0.26168823,False
+Henry Cavill__Henry Cavill_60,13,21,Henry Cavill,Robert Downey Jr,0.2830159,False
+Henry Cavill__Henry Cavill_20,13,6,Henry Cavill,Brad Pitt,0.19783656,False
+Henry Cavill__Henry Cavill_79,13,21,Henry Cavill,Robert Downey Jr,0.25644156,False
+Henry Cavill__Henry Cavill_8,13,21,Henry Cavill,Robert Downey Jr,0.3335966,False
+Henry Cavill__Henry Cavill_48,13,21,Henry Cavill,Robert Downey Jr,0.21079677,False
+Henry Cavill__Henry Cavill_47,13,15,Henry Cavill,Hugh Jackman,0.17544189,False
+Henry Cavill__Henry Cavill_85,13,6,Henry Cavill,Brad Pitt,0.19217198,False
+Henry Cavill__Henry Cavill_58,13,21,Henry Cavill,Robert Downey Jr,0.22873516,False
+Henry Cavill__Henry Cavill_9,13,15,Henry Cavill,Hugh Jackman,0.159402,False
+Henry Cavill__Henry Cavill_4,13,21,Henry Cavill,Robert Downey Jr,0.16441403,False
+Henry Cavill__Henry Cavill_102,13,12,Henry Cavill,Ellen Degeneres,0.19411267,False
+Hrithik Roshan__Hrithik Roshan_34,14,6,Hrithik Roshan,Brad Pitt,0.18592358,False
+Hrithik Roshan__Hrithik Roshan_40,14,21,Hrithik Roshan,Robert Downey Jr,0.13615184,False
+Hrithik Roshan__Hrithik Roshan_65,14,21,Hrithik Roshan,Robert Downey Jr,0.21620128,False
+Hrithik Roshan__Hrithik Roshan_78,14,6,Hrithik Roshan,Brad Pitt,0.21222883,False
+Hrithik Roshan__Hrithik Roshan_13,14,21,Hrithik Roshan,Robert Downey Jr,0.19944789,False
+Hrithik Roshan__Hrithik Roshan_87,14,2,Hrithik Roshan,Amitabh Bachchan,0.344297,False
+Hrithik Roshan__Hrithik Roshan_73,14,14,Hrithik Roshan,Hrithik Roshan,0.12871648,True
+Hrithik Roshan__Hrithik Roshan_1,14,21,Hrithik Roshan,Robert Downey Jr,0.18962495,False
+Hrithik Roshan__Hrithik Roshan_4,14,21,Hrithik Roshan,Robert Downey Jr,0.28628916,False
+Hrithik Roshan__Hrithik Roshan_53,14,23,Hrithik Roshan,Vijay Deverakonda,0.22181858,False
+Hrithik Roshan__Hrithik Roshan_84,14,23,Hrithik Roshan,Vijay Deverakonda,0.24494302,False
+Hrithik Roshan__Hrithik Roshan_10,14,21,Hrithik Roshan,Robert Downey Jr,0.20898432,False
+Hrithik Roshan__Hrithik Roshan_98,14,2,Hrithik Roshan,Amitabh Bachchan,0.16134128,False
+Hrithik Roshan__Hrithik Roshan_89,14,23,Hrithik Roshan,Vijay Deverakonda,0.2041114,False
+Hrithik Roshan__Hrithik Roshan_41,14,23,Hrithik Roshan,Vijay Deverakonda,0.21165931,False
+Hrithik Roshan__Hrithik Roshan_74,14,23,Hrithik Roshan,Vijay Deverakonda,0.57209915,False
+Hugh Jackman__Hugh Jackman_54,15,21,Hugh Jackman,Robert Downey Jr,0.3606332,False
+Hugh Jackman__Hugh Jackman_109,15,15,Hugh Jackman,Hugh Jackman,0.16308261,True
+Hugh Jackman__Hugh Jackman_73,15,6,Hugh Jackman,Brad Pitt,0.21643364,False
+Hugh Jackman__Hugh Jackman_90,15,6,Hugh Jackman,Brad Pitt,0.23659393,False
+Hugh Jackman__Hugh Jackman_15,15,15,Hugh Jackman,Hugh Jackman,0.21563046,True
+Hugh Jackman__Hugh Jackman_82,15,21,Hugh Jackman,Robert Downey Jr,0.3078941,False
+Hugh Jackman__Hugh Jackman_93,15,21,Hugh Jackman,Robert Downey Jr,0.2283916,False
+Hugh Jackman__Hugh Jackman_66,15,21,Hugh Jackman,Robert Downey Jr,0.32899722,False
+Hugh Jackman__Hugh Jackman_46,15,21,Hugh Jackman,Robert Downey Jr,0.26298305,False
+Hugh Jackman__Hugh Jackman_60,15,21,Hugh Jackman,Robert Downey Jr,0.22576833,False
+Hugh Jackman__Hugh Jackman_79,15,12,Hugh Jackman,Ellen Degeneres,0.36347798,False
+Hugh Jackman__Hugh Jackman_84,15,12,Hugh Jackman,Ellen Degeneres,0.24766968,False
+Hugh Jackman__Hugh Jackman_75,15,6,Hugh Jackman,Brad Pitt,0.23668402,False
+Hugh Jackman__Hugh Jackman_40,15,21,Hugh Jackman,Robert Downey Jr,0.24832211,False
+Hugh Jackman__Hugh Jackman_50,15,21,Hugh Jackman,Robert Downey Jr,0.16811834,False
+Hugh Jackman__Hugh Jackman_42,15,21,Hugh Jackman,Robert Downey Jr,0.21200287,False
+Hugh Jackman__Hugh Jackman_13,15,15,Hugh Jackman,Hugh Jackman,0.2158772,True
+Hugh Jackman__Hugh Jackman_6,15,21,Hugh Jackman,Robert Downey Jr,0.18554741,False
+Jessica Alba__Jessica Alba_6,16,16,Jessica Alba,Jessica Alba,0.111139305,True
+Jessica Alba__Jessica Alba_54,16,20,Jessica Alba,Priyanka Chopra,0.14635532,False
+Jessica Alba__Jessica Alba_35,16,7,Jessica Alba,Camila Cabello,0.26853585,False
+Jessica Alba__Jessica Alba_62,16,19,Jessica Alba,Natalie Portman,0.17642123,False
+Jessica Alba__Jessica Alba_70,16,16,Jessica Alba,Jessica Alba,0.13863885,True
+Jessica Alba__Jessica Alba_45,16,3,Jessica Alba,Andy Samberg,0.14061464,False
+Jessica Alba__Jessica Alba_39,16,7,Jessica Alba,Camila Cabello,0.16617268,False
+Jessica Alba__Jessica Alba_84,16,20,Jessica Alba,Priyanka Chopra,0.107256114,False
+Jessica Alba__Jessica Alba_65,16,16,Jessica Alba,Jessica Alba,0.16745013,True
+Jessica Alba__Jessica Alba_69,16,5,Jessica Alba,Billie Eilish,0.15828766,False
+Jessica Alba__Jessica Alba_75,16,16,Jessica Alba,Jessica Alba,0.14994991,True
+Jessica Alba__Jessica Alba_73,16,0,Jessica Alba,Alexandra Daddario,0.14234382,False
+Jessica Alba__Jessica Alba_33,16,16,Jessica Alba,Jessica Alba,0.17093697,True
+Jessica Alba__Jessica Alba_16,16,16,Jessica Alba,Jessica Alba,0.20290184,True
+Jessica Alba__Jessica Alba_105,16,16,Jessica Alba,Jessica Alba,0.21146524,True
+Jessica Alba__Jessica Alba_18,16,7,Jessica Alba,Camila Cabello,0.13929345,False
+Jessica Alba__Jessica Alba_71,16,18,Jessica Alba,Margot Robbie,0.14240053,False
+Lisa Kudrow__Lisa Kudrow_26,17,6,Lisa Kudrow,Brad Pitt,0.20483327,False
+Lisa Kudrow__Lisa Kudrow_3,17,12,Lisa Kudrow,Ellen Degeneres,0.2399602,False
+Lisa Kudrow__Lisa Kudrow_18,17,12,Lisa Kudrow,Ellen Degeneres,0.34072176,False
+Lisa Kudrow__Lisa Kudrow_28,17,12,Lisa Kudrow,Ellen Degeneres,0.2535934,False
+Lisa Kudrow__Lisa Kudrow_61,17,8,Lisa Kudrow,Charlize Theron,0.17303044,False
+Lisa Kudrow__Lisa Kudrow_57,17,12,Lisa Kudrow,Ellen Degeneres,0.23741253,False
+Lisa Kudrow__Lisa Kudrow_52,17,12,Lisa Kudrow,Ellen Degeneres,0.41419736,False
+Lisa Kudrow__Lisa Kudrow_33,17,8,Lisa Kudrow,Charlize Theron,0.169941,False
+Lisa Kudrow__Lisa Kudrow_7,17,12,Lisa Kudrow,Ellen Degeneres,0.3092646,False
+Lisa Kudrow__Lisa Kudrow_19,17,12,Lisa Kudrow,Ellen Degeneres,0.41487753,False
+Lisa Kudrow__Lisa Kudrow_11,17,9,Lisa Kudrow,Claire Holt,0.20703796,False
+Margot Robbie__Margot Robbie_12,18,3,Margot Robbie,Andy Samberg,0.115889005,False
+Margot Robbie__Margot Robbie_61,18,12,Margot Robbie,Ellen Degeneres,0.34089538,False
+Margot Robbie__Margot Robbie_8,18,3,Margot Robbie,Andy Samberg,0.18489619,False
+Margot Robbie__Margot Robbie_10,18,12,Margot Robbie,Ellen Degeneres,0.30448955,False
+Margot Robbie__Margot Robbie_59,18,12,Margot Robbie,Ellen Degeneres,0.3873065,False
+Margot Robbie__Margot Robbie_13,18,5,Margot Robbie,Billie Eilish,0.1436648,False
+Margot Robbie__Margot Robbie_54,18,12,Margot Robbie,Ellen Degeneres,0.24180815,False
+Margot Robbie__Margot Robbie_17,18,9,Margot Robbie,Claire Holt,0.1611045,False
+Margot Robbie__Margot Robbie_5,18,12,Margot Robbie,Ellen Degeneres,0.20943828,False
+Margot Robbie__Margot Robbie_67,18,16,Margot Robbie,Jessica Alba,0.18225265,False
+Margot Robbie__Margot Robbie_35,18,6,Margot Robbie,Brad Pitt,0.17225283,False
+Margot Robbie__Margot Robbie_70,18,21,Margot Robbie,Robert Downey Jr,0.21420684,False
+Natalie Portman__Natalie Portman_72,19,18,Natalie Portman,Margot Robbie,0.14574777,False
+Natalie Portman__Natalie Portman_36,19,19,Natalie Portman,Natalie Portman,0.14407037,True
+Natalie Portman__Natalie Portman_39,19,23,Natalie Portman,Vijay Deverakonda,0.12873998,False
+Natalie Portman__Natalie Portman_93,19,5,Natalie Portman,Billie Eilish,0.20287314,False
+Natalie Portman__Natalie Portman_90,19,9,Natalie Portman,Claire Holt,0.1640889,False
+Natalie Portman__Natalie Portman_59,19,18,Natalie Portman,Margot Robbie,0.16378453,False
+Natalie Portman__Natalie Portman_11,19,20,Natalie Portman,Priyanka Chopra,0.19982062,False
+Natalie Portman__Natalie Portman_55,19,8,Natalie Portman,Charlize Theron,0.12734227,False
+Natalie Portman__Natalie Portman_21,19,20,Natalie Portman,Priyanka Chopra,0.09521371,False
+Natalie Portman__Natalie Portman_40,19,9,Natalie Portman,Claire Holt,0.15261915,False
+Natalie Portman__Natalie Portman_77,19,9,Natalie Portman,Claire Holt,0.1875778,False
+Natalie Portman__Natalie Portman_41,19,21,Natalie Portman,Robert Downey Jr,0.17128408,False
+Natalie Portman__Natalie Portman_76,19,0,Natalie Portman,Alexandra Daddario,0.17150223,False
+Natalie Portman__Natalie Portman_78,19,5,Natalie Portman,Billie Eilish,0.16585958,False
+Natalie Portman__Natalie Portman_79,19,9,Natalie Portman,Claire Holt,0.17187133,False
+Natalie Portman__Natalie Portman_7,19,19,Natalie Portman,Natalie Portman,0.1587202,True
+Natalie Portman__Natalie Portman_83,19,16,Natalie Portman,Jessica Alba,0.120811395,False
+Priyanka Chopra__Priyanka Chopra_101,20,7,Priyanka Chopra,Camila Cabello,0.26954728,False
+Priyanka Chopra__Priyanka Chopra_68,20,20,Priyanka Chopra,Priyanka Chopra,0.20397247,True
+Priyanka Chopra__Priyanka Chopra_7,20,2,Priyanka Chopra,Amitabh Bachchan,0.23128511,False
+Priyanka Chopra__Priyanka Chopra_65,20,7,Priyanka Chopra,Camila Cabello,0.289463,False
+Priyanka Chopra__Priyanka Chopra_18,20,7,Priyanka Chopra,Camila Cabello,0.2867162,False
+Priyanka Chopra__Priyanka Chopra_40,20,23,Priyanka Chopra,Vijay Deverakonda,0.16227482,False
+Priyanka Chopra__Priyanka Chopra_15,20,7,Priyanka Chopra,Camila Cabello,0.23873687,False
+Priyanka Chopra__Priyanka Chopra_24,20,7,Priyanka Chopra,Camila Cabello,0.28923297,False
+Priyanka Chopra__Priyanka Chopra_22,20,3,Priyanka Chopra,Andy Samberg,0.092600614,False
+Priyanka Chopra__Priyanka Chopra_32,20,7,Priyanka Chopra,Camila Cabello,0.2581084,False
+Priyanka Chopra__Priyanka Chopra_29,20,5,Priyanka Chopra,Billie Eilish,0.086384416,False
+Priyanka Chopra__Priyanka Chopra_63,20,20,Priyanka Chopra,Priyanka Chopra,0.17995422,True
+Priyanka Chopra__Priyanka Chopra_46,20,7,Priyanka Chopra,Camila Cabello,0.23638436,False
+Priyanka Chopra__Priyanka Chopra_31,20,7,Priyanka Chopra,Camila Cabello,0.24583286,False
+Priyanka Chopra__Priyanka Chopra_28,20,7,Priyanka Chopra,Camila Cabello,0.3182731,False
+Priyanka Chopra__Priyanka Chopra_42,20,7,Priyanka Chopra,Camila Cabello,0.34946358,False
+Robert Downey Jr__Robert Downey Jr_111,21,2,Robert Downey Jr,Amitabh Bachchan,0.27304995,False
+Robert Downey Jr__Robert Downey Jr_31,21,21,Robert Downey Jr,Robert Downey Jr,0.20627436,True
+Robert Downey Jr__Robert Downey Jr_24,21,21,Robert Downey Jr,Robert Downey Jr,0.1633775,True
+Robert Downey Jr__Robert Downey Jr_3,21,21,Robert Downey Jr,Robert Downey Jr,0.29137316,True
+Robert Downey Jr__Robert Downey Jr_110,21,21,Robert Downey Jr,Robert Downey Jr,0.22375688,True
+Robert Downey Jr__Robert Downey Jr_46,21,3,Robert Downey Jr,Andy Samberg,0.12002417,False
+Robert Downey Jr__Robert Downey Jr_58,21,21,Robert Downey Jr,Robert Downey Jr,0.26610017,True
+Robert Downey Jr__Robert Downey Jr_67,21,21,Robert Downey Jr,Robert Downey Jr,0.20740472,True
+Robert Downey Jr__Robert Downey Jr_81,21,6,Robert Downey Jr,Brad Pitt,0.2136863,False
+Robert Downey Jr__Robert Downey Jr_60,21,21,Robert Downey Jr,Robert Downey Jr,0.22663388,True
+Robert Downey Jr__Robert Downey Jr_14,21,21,Robert Downey Jr,Robert Downey Jr,0.14554405,True
+Robert Downey Jr__Robert Downey Jr_21,21,21,Robert Downey Jr,Robert Downey Jr,0.26400536,True
+Robert Downey Jr__Robert Downey Jr_26,21,21,Robert Downey Jr,Robert Downey Jr,0.28115493,True
+Robert Downey Jr__Robert Downey Jr_10,21,21,Robert Downey Jr,Robert Downey Jr,0.24979545,True
+Robert Downey Jr__Robert Downey Jr_107,21,21,Robert Downey Jr,Robert Downey Jr,0.34512845,True
+Robert Downey Jr__Robert Downey Jr_0,21,2,Robert Downey Jr,Amitabh Bachchan,0.35391682,False
+Robert Downey Jr__Robert Downey Jr_68,21,2,Robert Downey Jr,Amitabh Bachchan,0.5669441,False
+Robert Downey Jr__Robert Downey Jr_49,21,6,Robert Downey Jr,Brad Pitt,0.19750032,False
+Roger Federer__Roger Federer_76,22,22,Roger Federer,Roger Federer,0.1731875,True
+Roger Federer__Roger Federer_59,22,2,Roger Federer,Amitabh Bachchan,0.29534146,False
+Roger Federer__Roger Federer_70,22,15,Roger Federer,Hugh Jackman,0.2905684,False
+Roger Federer__Roger Federer_58,22,21,Roger Federer,Robert Downey Jr,0.31044137,False
+Roger Federer__Roger Federer_18,22,15,Roger Federer,Hugh Jackman,0.1981974,False
+Roger Federer__Roger Federer_4,22,6,Roger Federer,Brad Pitt,0.19385876,False
+Roger Federer__Roger Federer_69,22,22,Roger Federer,Roger Federer,0.2409806,True
+Roger Federer__Roger Federer_51,22,6,Roger Federer,Brad Pitt,0.21588078,False
+Roger Federer__Roger Federer_75,22,6,Roger Federer,Brad Pitt,0.22457545,False
+Roger Federer__Roger Federer_66,22,21,Roger Federer,Robert Downey Jr,0.2177718,False
+Roger Federer__Roger Federer_3,22,21,Roger Federer,Robert Downey Jr,0.25329742,False
+Roger Federer__Roger Federer_48,22,15,Roger Federer,Hugh Jackman,0.24795799,False
+Roger Federer__Roger Federer_53,22,22,Roger Federer,Roger Federer,0.14853008,True
+Vijay Deverakonda__Vijay Deverakonda_113,23,23,Vijay Deverakonda,Vijay Deverakonda,0.29199147,True
+Vijay Deverakonda__Vijay Deverakonda_95,23,23,Vijay Deverakonda,Vijay Deverakonda,0.29668158,True
+Vijay Deverakonda__Vijay Deverakonda_18,23,21,Vijay Deverakonda,Robert Downey Jr,0.20614234,False
+Vijay Deverakonda__Vijay Deverakonda_51,23,2,Vijay Deverakonda,Amitabh Bachchan,0.2660699,False
+Vijay Deverakonda__Vijay Deverakonda_75,23,23,Vijay Deverakonda,Vijay Deverakonda,0.17779261,True
+Vijay Deverakonda__Vijay Deverakonda_28,23,23,Vijay Deverakonda,Vijay Deverakonda,0.58631605,True
+Vijay Deverakonda__Vijay Deverakonda_66,23,23,Vijay Deverakonda,Vijay Deverakonda,0.41513705,True
+Vijay Deverakonda__Vijay Deverakonda_2,23,23,Vijay Deverakonda,Vijay Deverakonda,0.48856094,True
+Vijay Deverakonda__Vijay Deverakonda_47,23,20,Vijay Deverakonda,Priyanka Chopra,0.21844603,False
+Vijay Deverakonda__Vijay Deverakonda_77,23,23,Vijay Deverakonda,Vijay Deverakonda,0.22855166,True
+Vijay Deverakonda__Vijay Deverakonda_94,23,23,Vijay Deverakonda,Vijay Deverakonda,0.2692368,True
+Vijay Deverakonda__Vijay Deverakonda_85,23,20,Vijay Deverakonda,Priyanka Chopra,0.27192077,False
+Vijay Deverakonda__Vijay Deverakonda_25,23,23,Vijay Deverakonda,Vijay Deverakonda,0.27070424,True
+Vijay Deverakonda__Vijay Deverakonda_111,23,15,Vijay Deverakonda,Hugh Jackman,0.16666164,False
+Vijay Deverakonda__Vijay Deverakonda_6,23,2,Vijay Deverakonda,Amitabh Bachchan,0.47775954,False
+Vijay Deverakonda__Vijay Deverakonda_4,23,23,Vijay Deverakonda,Vijay Deverakonda,0.17596927,True
+Vijay Deverakonda__Vijay Deverakonda_55,23,23,Vijay Deverakonda,Vijay Deverakonda,0.4050195,True
+Vijay Deverakonda__Vijay Deverakonda_52,23,2,Vijay Deverakonda,Amitabh Bachchan,0.5066353,False
+Zac Efron__Zac Efron_64,24,6,Zac Efron,Brad Pitt,0.205623,False
+Zac Efron__Zac Efron_43,24,19,Zac Efron,Natalie Portman,0.10478944,False
+Zac Efron__Zac Efron_42,24,2,Zac Efron,Amitabh Bachchan,0.18386653,False
+Zac Efron__Zac Efron_71,24,2,Zac Efron,Amitabh Bachchan,0.14174397,False
+Zac Efron__Zac Efron_66,24,6,Zac Efron,Brad Pitt,0.17906213,False
+Zac Efron__Zac Efron_11,24,6,Zac Efron,Brad Pitt,0.1646356,False
+Zac Efron__Zac Efron_82,24,12,Zac Efron,Ellen Degeneres,0.2401189,False
+Zac Efron__Zac Efron_80,24,21,Zac Efron,Robert Downey Jr,0.15403208,False
+Zac Efron__Zac Efron_57,24,21,Zac Efron,Robert Downey Jr,0.20929013,False
+Zac Efron__Zac Efron_9,24,23,Zac Efron,Vijay Deverakonda,0.40997025,False
+Zac Efron__Zac Efron_32,24,7,Zac Efron,Camila Cabello,0.17379723,False
+Zac Efron__Zac Efron_84,24,21,Zac Efron,Robert Downey Jr,0.2555305,False
+Zac Efron__Zac Efron_39,24,12,Zac Efron,Ellen Degeneres,0.1760991,False
+Zac Efron__Zac Efron_75,24,15,Zac Efron,Hugh Jackman,0.18032943,False
+Zac Efron__Zac Efron_83,24,12,Zac Efron,Ellen Degeneres,0.29451755,False

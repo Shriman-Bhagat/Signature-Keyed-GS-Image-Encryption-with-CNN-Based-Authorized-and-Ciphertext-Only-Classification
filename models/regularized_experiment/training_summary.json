@@ -1,0 +1,20 @@
+{
+  "backbone": "MobileNetV2 ImageNet",
+  "augmentation": [
+    "horizontal_flip",
+    "rotation_0.025",
+    "zoom_0.06",
+    "translation_0.025",
+    "contrast_0.12"
+  ],
+  "regularization": {
+    "dropout": 0.5,
+    "dense_l2": 0.0005
+  },
+  "fine_tuned_backbone_layers": 30,
+  "best_head_val_accuracy": 0.7060605883598328,
+  "best_finetune_val_accuracy": 0.7848485112190247,
+  "train_rows": 3172,
+  "validation_originals": 330,
+  "note": "Test set was not used for model selection."
+}

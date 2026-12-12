@@ -1,0 +1,25 @@
+{
+  "authorized_key_available": {
+    "test_samples": 366,
+    "accuracy": 0.2568306010928962,
+    "balanced_accuracy": 0.24951346692523163,
+    "macro_precision": 0.2225338133918305,
+    "macro_recall": 0.24951346692523163,
+    "macro_f1": 0.18250306177173858,
+    "mean_max_confidence": 0.2395785003900528,
+    "mean_true_class_probability": 0.14837411046028137
+  },
+  "attacker_ciphertext_only": {
+    "test_samples": 366,
+    "accuracy": 0.04918032786885246,
+    "balanced_accuracy": 0.04,
+    "macro_precision": 0.0019672131147540984,
+    "macro_recall": 0.04,
+    "macro_f1": 0.00375,
+    "mean_max_confidence": 0.12457946687936783,
+    "mean_true_class_probability": 0.04122991859912872
+  },
+  "accuracy_gap": 0.20765027322404372,
+  "test_protocol": "Both models evaluated on the same original held-out test images. Authorized input is genuine-key processed; attacker input is the transmitted ciphertext phase encoded as cosine and sine channels.",
+  "security_note": "This measures this specific supervised ciphertext-only attacker. It is not by itself a proof of cryptographic security."
+}

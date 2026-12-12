@@ -1,0 +1,165 @@
+{
+  "Alexandra Daddario": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 15.0
+  },
+  "Alia Bhatt": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 13.0
+  },
+  "Amitabh Bachchan": {
+    "precision": 0.375,
+    "recall": 1.0,
+    "f1-score": 0.5454545454545454,
+    "support": 12.0
+  },
+  "Andy Samberg": {
+    "precision": 0.13333333333333333,
+    "recall": 0.13333333333333333,
+    "f1-score": 0.13333333333333333,
+    "support": 15.0
+  },
+  "Anushka Sharma": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 11.0
+  },
+  "Billie Eilish": {
+    "precision": 0.2631578947368421,
+    "recall": 0.3125,
+    "f1-score": 0.2857142857142857,
+    "support": 16.0
+  },
+  "Brad Pitt": {
+    "precision": 0.30303030303030304,
+    "recall": 0.5555555555555556,
+    "f1-score": 0.39215686274509803,
+    "support": 18.0
+  },
+  "Camila Cabello": {
+    "precision": 0.3157894736842105,
+    "recall": 0.8571428571428571,
+    "f1-score": 0.46153846153846156,
+    "support": 14.0
+  },
+  "Charlize Theron": {
+    "precision": 0.2222222222222222,
+    "recall": 0.15384615384615385,
+    "f1-score": 0.18181818181818182,
+    "support": 13.0
+  },
+  "Claire Holt": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 15.0
+  },
+  "Courtney Cox": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 12.0
+  },
+  "Elizabeth Olsen": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 12.0
+  },
+  "Ellen Degeneres": {
+    "precision": 0.23255813953488372,
+    "recall": 0.8333333333333334,
+    "f1-score": 0.36363636363636365,
+    "support": 12.0
+  },
+  "Henry Cavill": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 17.0
+  },
+  "Hrithik Roshan": {
+    "precision": 1.0,
+    "recall": 0.0625,
+    "f1-score": 0.11764705882352941,
+    "support": 16.0
+  },
+  "Hugh Jackman": {
+    "precision": 0.25,
+    "recall": 0.16666666666666666,
+    "f1-score": 0.2,
+    "support": 18.0
+  },
+  "Jessica Alba": {
+    "precision": 0.3333333333333333,
+    "recall": 0.4117647058823529,
+    "f1-score": 0.3684210526315789,
+    "support": 17.0
+  },
+  "Lisa Kudrow": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 11.0
+  },
+  "Margot Robbie": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 12.0
+  },
+  "Natalie Portman": {
+    "precision": 0.3333333333333333,
+    "recall": 0.11764705882352941,
+    "f1-score": 0.17391304347826086,
+    "support": 17.0
+  },
+  "Priyanka Chopra": {
+    "precision": 0.1111111111111111,
+    "recall": 0.125,
+    "f1-score": 0.11764705882352941,
+    "support": 16.0
+  },
+  "Robert Downey Jr": {
+    "precision": 0.19047619047619047,
+    "recall": 0.6666666666666666,
+    "f1-score": 0.2962962962962963,
+    "support": 18.0
+  },
+  "Roger Federer": {
+    "precision": 1.0,
+    "recall": 0.23076923076923078,
+    "f1-score": 0.375,
+    "support": 13.0
+  },
+  "Vijay Deverakonda": {
+    "precision": 0.5,
+    "recall": 0.6111111111111112,
+    "f1-score": 0.55,
+    "support": 18.0
+  },
+  "Zac Efron": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 15.0
+  },
+  "accuracy": 0.2568306010928962,
+  "macro avg": {
+    "precision": 0.2225338133918305,
+    "recall": 0.24951346692523163,
+    "f1-score": 0.18250306177173858,
+    "support": 366.0
+  },
+  "weighted avg": {
+    "precision": 0.233074845641814,
+    "recall": 0.2568306010928962,
+    "f1-score": 0.19141321498540878,
+    "support": 366.0
+  }
+}

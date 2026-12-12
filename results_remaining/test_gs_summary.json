@@ -1,0 +1,15 @@
+{
+  "split": "test",
+  "number_of_original_images": 366,
+  "mean_gs_final_cc": 0.9995792198702286,
+  "std_gs_final_cc": 0.00017750140917612042,
+  "mean_gs_final_relative_rmse": 0.011437200854629116,
+  "mean_plaintext_magnitude_correlation": 0.9994653313519637,
+  "mean_correct_key_mse": 9.401620205170844e-05,
+  "mean_correct_key_psnr_db": 41.3876940441194,
+  "mean_correct_key_ssim": 0.973618608517725,
+  "mean_ciphertext_phase_entropy_bits": 7.991568194226085,
+  "note": "Wrong-key metrics compare normalized decrypted Fourier magnitudes against normalized plaintext. They are not a formal cryptographic security proof.",
+  "mean_wrong_random_05.png_magnitude_corr": -0.0004375920852948112,
+  "mean_wrong_random_06.png_magnitude_corr": -0.0003300743785157539
+}

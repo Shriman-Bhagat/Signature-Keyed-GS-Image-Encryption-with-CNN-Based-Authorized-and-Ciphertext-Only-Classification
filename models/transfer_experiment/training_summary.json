@@ -1,0 +1,7 @@
+{
+  "best_head_val_accuracy": 0.739393949508667,
+  "best_finetune_val_accuracy": 0.8181818127632141,
+  "backbone": "MobileNetV2",
+  "pretrained_imagenet": true,
+  "input": "genuine-key recovered Fourier magnitude, resized 224x224 RGB"
+}
