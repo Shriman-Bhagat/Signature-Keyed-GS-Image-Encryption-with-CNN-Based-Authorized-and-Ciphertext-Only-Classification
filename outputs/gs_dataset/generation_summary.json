@@ -1,0 +1,20 @@
+{
+  "processed_originals": 2282,
+  "processed_views": 3868,
+  "failed": [],
+  "iterations": 600,
+  "correct_key": "keys\\1.png",
+  "training_wrong_keys": [
+    "wrong_supplied_2.png",
+    "wrong_random_01.png",
+    "wrong_random_02.png",
+    "wrong_random_03.png",
+    "wrong_random_04.png"
+  ],
+  "heldout_wrong_keys": [
+    "wrong_random_05.png",
+    "wrong_random_06.png"
+  ],
+  "augmentation_count": 1,
+  "workers": 4
+}
